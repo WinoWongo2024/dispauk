@@ -1,15 +1,5 @@
 [
   {
-    "at": "2026-09-13T11:24:05.982754+00:00",
-    "stations": 618,
-    "units": 1535,
-    "personnel": 45027,
-    "dispatchCentres": 36,
-    "durationSeconds": 22,
-    "ok": true,
-    "creditsCurrent": 518304
-  },
-  {
     "at": "2026-09-13T15:53:53.791529+00:00",
     "stations": 618,
     "units": 1535,
@@ -1678,5 +1668,15 @@
     "durationSeconds": 22,
     "ok": true,
     "creditsCurrent": 1311357
+  },
+  {
+    "at": "2026-11-29T23:50:25.999016+00:00",
+    "stations": 751,
+    "units": 1719,
+    "personnel": 81509,
+    "dispatchCentres": 49,
+    "durationSeconds": 24,
+    "ok": true,
+    "creditsCurrent": 1423945
   }
 ]

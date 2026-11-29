@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-29T17:30:48.033964+00:00",
+  "updatedAt": "2026-11-29T23:50:25.999016+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 22,
+    "durationSeconds": 24,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,11 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1706,
-    "5": 3,
-    "4": 10
+    "2": 1669,
+    "4": 38,
+    "6": 1,
+    "5": 8,
+    "1": 3
   },
   "vehiclesByType": {
     "5": 661,
@@ -4697,6 +4699,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2601003,
+      "name": "Calais Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 50.94134178407311,
+      "lon": 1.8916250200624523,
+      "personnel": 0,
+      "small": false,
+      "region": "Other / Overseas",
+      "dcId": 2649006,
+      "dcName": "France 🇫🇷 FCR ",
+      "dcAssign": "api"
+    },
+    {
       "id": 2471869,
       "name": "Chepstow Ambulance Station",
       "type": "Ambulance Station",
@@ -6070,6 +6087,21 @@
       "lat": 54.13808720369759,
       "lon": -0.8041484841334148,
       "personnel": 200,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2325713,
+      "name": "Scarborough General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 4,
+      "lat": 54.28179980467448,
+      "lon": -0.4370821595078071,
+      "personnel": 0,
       "small": false,
       "region": "North",
       "dcId": 1988744,
@@ -7784,21 +7816,6 @@
       "region": "North",
       "dcId": 1988744,
       "dcName": "(M2XN) North Yorkshire FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2601003,
-      "name": "Calais Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 0,
-      "lat": 50.94134178407311,
-      "lon": 1.8916250200624523,
-      "personnel": 0,
-      "small": false,
-      "region": "Other / Overseas",
-      "dcId": 2649006,
-      "dcName": "France 🇫🇷 FCR ",
       "dcAssign": "api"
     },
     {
@@ -10109,21 +10126,6 @@
       "region": "South West",
       "dcId": 2638184,
       "dcName": "Cornwall FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2325713,
-      "name": "Scarborough General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 4,
-      "lat": 54.28179980467448,
-      "lon": -0.4370821595078071,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -13143,21 +13145,21 @@
       "name": "RHTHT | HRL-008/SAR4x4-001",
       "type": 93,
       "buildingId": 1845638,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5330397,
       "name": "KGXSP | BTP-002/IRV-001",
       "type": 8,
       "buildingId": 1983967,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5330403,
       "name": "KGXSP | BTP-002/IRV-002",
       "type": 8,
       "buildingId": 1983967,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5330499,
@@ -13234,7 +13236,7 @@
       "name": "WSTM’R | RNLI-001/4×4-001",
       "type": 66,
       "buildingId": 1984410,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5331712,
@@ -13458,14 +13460,14 @@
       "name": "STR | MET-006/IRV-001",
       "type": 8,
       "buildingId": 2041380,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5489761,
       "name": "WSTM’R | SAR-001/OSV-001",
       "type": 86,
       "buildingId": 2041378,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5489786,
@@ -13633,7 +13635,7 @@
       "name": "CoLP | MET-001/IRV-002",
       "type": 8,
       "buildingId": 2033679,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272828,
@@ -13899,7 +13901,7 @@
       "name": "WSTM’R | SAR-001/OST-001",
       "type": 87,
       "buildingId": 2041378,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6293908,
@@ -13910,15 +13912,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 1311357,
-    "credits_user_total": 185113023,
-    "credits_alliance_current": 416945103,
+    "credits_user_current": 1423945,
+    "credits_user_total": 185238131,
+    "credits_alliance_current": 417028035,
     "coins_user_current": 994,
-    "credits_alliance_total": 30610407158
+    "credits_alliance_total": 30612413813
   },
   "alliance": {
     "users": 1862,
-    "online": 3,
+    "online": 4,
     "rank": 9,
     "financeActive": true
   }
