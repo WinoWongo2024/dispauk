@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:12:57.268379+00:00",
+  "updatedAt": "2026-11-30T20:58:41.130728+00:00",
   "source": "missionchief.co.uk",
   "sync": {
     "durationSeconds": 25,
@@ -22,7 +22,7 @@
     "dispatchCentres": 49,
     "allianceBuildings": 1199,
     "equipments": 15,
-    "missionTypes": 1086
+    "missionTypes": 1087
   },
   "stationsByType": {
     "Health Centre": 2,
@@ -60,9 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "4": 36,
-    "2": 1680,
-    "5": 3
+    "2": 1692,
+    "4": 18,
+    "6": 1,
+    "5": 8
   },
   "vehiclesByType": {
     "5": 661,
@@ -7292,21 +7293,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2325713,
-      "name": "Scarborough General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 4,
-      "lat": 54.28179980467448,
-      "lon": -0.4370821595078071,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2339238,
       "name": "(HANG-003) Heathrow Airport ",
       "type": "Police Station",
@@ -9404,6 +9390,21 @@
       "region": "Midlands",
       "dcId": 2650937,
       "dcName": "Shropshire FCR ",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2325713,
+      "name": "Scarborough General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 4,
+      "lat": 54.28179980467448,
+      "lon": -0.4370821595078071,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -13073,7 +13074,7 @@
       "name": "WCP | LFB-008/WL-001",
       "type": 0,
       "buildingId": 1987510,
-      "status": 4
+      "status": 2
     },
     {
       "id": 4926743,
@@ -13136,7 +13137,7 @@
       "name": "HLBRN | HRL-004/FO-001",
       "type": 3,
       "buildingId": 1845393,
-      "status": 4
+      "status": 2
     },
     {
       "id": 4929766,
@@ -13164,7 +13165,7 @@
       "name": "EUS | LFB-004/WL-001",
       "type": 0,
       "buildingId": 1984004,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5330618,
@@ -13192,7 +13193,7 @@
       "name": "QW | LFB-007/WL-001",
       "type": 0,
       "buildingId": 1984339,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5331507,
@@ -13206,14 +13207,14 @@
       "name": "QW | LFB-007/WL-002",
       "type": 0,
       "buildingId": 1984339,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5331632,
       "name": "K4T2",
       "type": 8,
       "buildingId": 1984387,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5331635,
@@ -13297,14 +13298,14 @@
       "name": "MA | LFB-005/WL-001",
       "type": 0,
       "buildingId": 1987510,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5340155,
       "name": "MA | LFB-005/RSU-001",
       "type": 4,
       "buildingId": 1987510,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5340164,
@@ -13353,7 +13354,7 @@
       "name": "K4T1",
       "type": 8,
       "buildingId": 1984387,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5341628,
@@ -13423,7 +13424,7 @@
       "name": "CoL | HRL-001/FO-001",
       "type": 3,
       "buildingId": 2033681,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5467039,
@@ -13682,7 +13683,7 @@
       "name": "Fire Officer",
       "type": 3,
       "buildingId": 2312456,
-      "status": 4
+      "status": 2
     },
     {
       "id": 6272993,
@@ -13829,7 +13830,7 @@
       "name": "WFS | LFB-009/CARP-001",
       "type": 17,
       "buildingId": 2318768,
-      "status": 4
+      "status": 2
     },
     {
       "id": 6290890,
@@ -13906,19 +13907,19 @@
       "name": "ELGH | HFS-004/CARP-001",
       "type": 17,
       "buildingId": 2319651,
-      "status": 4
+      "status": 2
     }
   ],
   "credits": {
-    "credits_user_current": 1554923,
-    "credits_user_total": 185381445,
-    "credits_alliance_current": 417089542,
+    "credits_user_current": 1574931,
+    "credits_user_total": 185403677,
+    "credits_alliance_current": 417155879,
     "coins_user_current": 999,
-    "credits_alliance_total": 30613796454
+    "credits_alliance_total": 30615980211
   },
   "alliance": {
     "users": 1862,
-    "online": 2,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
