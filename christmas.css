@@ -113,3 +113,58 @@ html[data-xmas="5"] body {
   #xmas-snow span { animation: none !important; opacity: 0.2; }
   #xmas-snow { opacity: 0.15; }
 }
+
+/* ===== Festive countdown (year-round, same dark dashboard style) ===== */
+.countdown-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 2px solid var(--xmas-gold);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 12px 0 0;
+  max-width: 420px;
+}
+.countdown-label {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--xmas-gold);
+  margin-bottom: 4px;
+}
+.countdown-numbers {
+  display: flex;
+  gap: 14px;
+}
+.countdown-numbers > div {
+  text-align: center;
+  min-width: 44px;
+}
+.countdown-numbers strong {
+  display: block;
+  font-family: "Roboto Mono", ui-monospace, monospace;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text, #e5e7eb);
+}
+.countdown-numbers span {
+  font-size: 0.7rem;
+  color: var(--text-muted, rgba(255, 255, 255, 0.65));
+}
+.countdown-note {
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted, rgba(255, 255, 255, 0.65));
+}
+html[data-xmas] .countdown-card {
+  border-color: color-mix(in srgb, rgba(255, 255, 255, 0.12) calc(100% - var(--xmas) * 40%), var(--xmas-red));
+}
+@media (max-width: 520px) {
+  .countdown-card { max-width: none; }
+  .countdown-numbers { gap: 10px; }
+  .countdown-numbers > div { min-width: 38px; }
+  .countdown-numbers strong { font-size: 1.15rem; }
+}

@@ -11,6 +11,67 @@
     return Math.max(0, Math.min(1, t));
   }
 
+  /* Festive countdown — runs year-round, not only in the theme window.
+     Christmas Day (25 Dec 00:00) while still ahead, then New Year's Day
+     (1 Jan 00:00), then the next Christmas. Never breaks the page. */
+  function getFestiveTarget(now) {
+    var y = now.getFullYear();
+    var xmas = new Date(y, 11, 25, 0, 0, 0);
+    if (now < xmas) {
+      return { target: xmas, label: 'Christmas Day', note: 'Until Christmas Day, 25 December ' + y };
+    }
+    var newYear = new Date(y + 1, 0, 1, 0, 0, 0);
+    if (now < newYear) {
+      return { target: newYear, label: "New Year's Day", note: "Until New Year's Day, 1 January " + (y + 1) };
+    }
+    return { target: new Date(y + 1, 11, 25, 0, 0, 0), label: 'Christmas Day', note: 'Until Christmas Day, 25 December ' + (y + 1) };
+  }
+
+  function pad2(n) {
+    return (n < 10 ? '0' : '') + String(n);
+  }
+
+  function updateCountdown() {
+    try {
+      var card = document.getElementById('festive-countdown');
+      if (!card) return;
+      var t = getFestiveTarget(new Date());
+      var diff = Math.max(0, t.target.getTime() - Date.now());
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor(diff / 3600000) % 24;
+      var mins = Math.floor(diff / 60000) % 60;
+      var secs = Math.floor(diff / 1000) % 60;
+      var label = card.querySelector('[data-countdown-label]');
+      var note = card.querySelector('[data-countdown-note]');
+      var dEl = card.querySelector('[data-cd-days]');
+      var hEl = card.querySelector('[data-cd-hours]');
+      var mEl = card.querySelector('[data-cd-mins]');
+      var sEl = card.querySelector('[data-cd-secs]');
+      if (label) label.textContent = t.label;
+      if (note) note.textContent = t.note;
+      if (dEl) dEl.textContent = String(days);
+      if (hEl) hEl.textContent = pad2(hours);
+      if (mEl) mEl.textContent = pad2(mins);
+      if (sEl) sEl.textContent = pad2(secs);
+    } catch (e) { /* never break the dashboard */ }
+  }
+
+  function initCountdown() {
+    try {
+      if (!document.getElementById('festive-countdown')) return;
+      /* Make sure the countdown styles are loaded even outside the festive window. */
+      if (!document.getElementById('xmas-css')) {
+        var link = document.createElement('link');
+        link.id = 'xmas-css';
+        link.rel = 'stylesheet';
+        link.href = '/christmas.css';
+        document.head.appendChild(link);
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    } catch (e) { /* never break the dashboard */ }
+  }
+
   function initChristmas() {
     try {
       if (!document.getElementById('xmas-css')) {
@@ -70,7 +131,9 @@
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initChristmas);
+    document.addEventListener('DOMContentLoaded', initCountdown);
   } else {
     initChristmas();
+    initCountdown();
   }
 })();
