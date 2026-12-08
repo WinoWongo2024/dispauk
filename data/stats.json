@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T04:06:56.780776+00:00",
+  "updatedAt": "2026-12-08T16:23:53.506180+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 22,
+    "durationSeconds": 24,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,8 +60,9 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1756,
-    "6": 1
+    "2": 1742,
+    "4": 6,
+    "5": 9
   },
   "vehiclesByType": {
     "5": 667,
@@ -3598,6 +3599,36 @@
       "dcAssign": "self"
     },
     {
+      "id": 2601003,
+      "name": "Calais Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 50.94134178407311,
+      "lon": 1.8916250200624523,
+      "personnel": 0,
+      "small": false,
+      "region": "Other / Overseas",
+      "dcId": 2649006,
+      "dcName": "France 🇫🇷 FCR ",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2572699,
+      "name": "St Martins Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 51.357944655837294,
+      "lon": -2.371638192902137,
+      "personnel": 0,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
+      "dcAssign": "api"
+    },
+    {
       "id": 2636820,
       "name": "Dorchester Ambulance Station",
       "type": "Ambulance Station",
@@ -4840,21 +4871,6 @@
       "region": "South East",
       "dcId": 1844373,
       "dcName": "London FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2601003,
-      "name": "Calais Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 0,
-      "lat": 50.94134178407311,
-      "lon": 1.8916250200624523,
-      "personnel": 0,
-      "small": false,
-      "region": "Other / Overseas",
-      "dcId": 2649006,
-      "dcName": "France 🇫🇷 FCR ",
       "dcAssign": "api"
     },
     {
@@ -7686,21 +7702,6 @@
       "lat": 51.21952374062008,
       "lon": -2.3267124370156784,
       "personnel": 200,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2572699,
-      "name": "St Martins Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 0,
-      "lat": 51.357944655837294,
-      "lon": -2.371638192902137,
-      "personnel": 0,
       "small": false,
       "region": "South West",
       "dcId": 2353684,
@@ -13431,14 +13432,14 @@
       "name": "KGXSP | BTP-002/IRV-001",
       "type": 8,
       "buildingId": 1983967,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5330403,
       "name": "KGXSP | BTP-002/IRV-002",
       "type": 8,
       "buildingId": 1983967,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5330499,
@@ -13459,7 +13460,7 @@
       "name": "EUS | LAS-002/AMB-001",
       "type": 5,
       "buildingId": 1984068,
-      "status": 2
+      "status": 5
     },
     {
       "id": 5330657,
@@ -14019,7 +14020,7 @@
       "name": "MBA | MET-003/IRV-002",
       "type": 8,
       "buildingId": 1987519,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6290340,
@@ -14191,15 +14192,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 3306361,
-    "credits_user_total": 189170813,
-    "credits_alliance_current": 419611161,
-    "coins_user_current": 615,
-    "credits_alliance_total": 30670030897
+    "credits_user_current": 3576779,
+    "credits_user_total": 189471058,
+    "credits_alliance_current": 419762363,
+    "coins_user_current": 614,
+    "credits_alliance_total": 30672546571
   },
   "alliance": {
     "users": 1861,
-    "online": 1,
+    "online": 2,
     "rank": 9,
     "financeActive": true
   }
