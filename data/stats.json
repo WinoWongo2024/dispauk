@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T16:23:53.506180+00:00",
+  "updatedAt": "2026-12-09T02:21:58.815460+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 24,
+    "durationSeconds": 22,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,11 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1742,
-    "4": 6,
-    "5": 9
+    "2": 1749,
+    "6": 1,
+    "1": 4,
+    "7": 1,
+    "4": 2
   },
   "vehiclesByType": {
     "5": 667,
@@ -3599,21 +3601,6 @@
       "dcAssign": "self"
     },
     {
-      "id": 2601003,
-      "name": "Calais Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 0,
-      "lat": 50.94134178407311,
-      "lon": 1.8916250200624523,
-      "personnel": 0,
-      "small": false,
-      "region": "Other / Overseas",
-      "dcId": 2649006,
-      "dcName": "France 🇫🇷 FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2572699,
       "name": "St Martins Hospital",
       "type": "Hospital",
@@ -3971,21 +3958,6 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
-      "id": 1984392,
-      "name": "Alliance Hospital - St Mary’s Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.51711454186931,
-      "lon": -0.17422326377227623,
-      "personnel": 0,
-      "small": false,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
       "dcAssign": "api"
     },
     {
@@ -6689,21 +6661,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 1987519,
-      "name": "(MET-003) MarbleArch",
-      "type": "Police Station",
-      "typeId": 6,
-      "level": 2,
-      "lat": 51.51473303698452,
-      "lon": -0.15935976855465364,
-      "personnel": 200,
-      "small": true,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2621008,
       "name": "Chesterfield Ambulance Station",
       "type": "Ambulance Station",
@@ -8789,6 +8746,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 1984392,
+      "name": "Alliance Hospital - St Mary’s Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.51711454186931,
+      "lon": -0.17422326377227623,
+      "personnel": 0,
+      "small": false,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2481623,
       "name": "Shepton Mallet Police Station",
       "type": "Police Station",
@@ -9389,21 +9361,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2696503,
-      "name": "Wexford General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 7,
-      "lat": 52.34295602238424,
-      "lon": -6.482794804823036,
-      "personnel": 0,
-      "small": false,
-      "region": "Wales",
-      "dcId": 2650384,
-      "dcName": "Republic of Ireland (ROI) 🇮🇪",
-      "dcAssign": "api"
-    },
-    {
       "id": 2652887,
       "name": "Blankenberge Ambulance Station",
       "type": "Ambulance Station",
@@ -9476,6 +9433,21 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
+      "dcAssign": "api"
+    },
+    {
+      "id": 1987519,
+      "name": "(MET-003) MarbleArch",
+      "type": "Police Station",
+      "typeId": 6,
+      "level": 2,
+      "lat": 51.51473303698452,
+      "lon": -0.15935976855465364,
+      "personnel": 200,
+      "small": true,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
       "dcAssign": "api"
     },
     {
@@ -9854,6 +9826,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2696503,
+      "name": "Wexford General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 7,
+      "lat": 52.34295602238424,
+      "lon": -6.482794804823036,
+      "personnel": 0,
+      "small": false,
+      "region": "Wales",
+      "dcId": 2650384,
+      "dcName": "Republic of Ireland (ROI) 🇮🇪",
+      "dcAssign": "api"
+    },
+    {
       "id": 2505578,
       "name": "Bath Bomb Squad",
       "type": "Bomb Disposal",
@@ -9881,6 +9868,21 @@
       "region": "Midlands",
       "dcId": 2701662,
       "dcName": "Norfolk FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2601003,
+      "name": "Calais Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 50.94134178407311,
+      "lon": 1.8916250200624523,
+      "personnel": 0,
+      "small": false,
+      "region": "Other / Overseas",
+      "dcId": 2649006,
+      "dcName": "France 🇫🇷 FCR ",
       "dcAssign": "api"
     },
     {
@@ -13432,14 +13434,14 @@
       "name": "KGXSP | BTP-002/IRV-001",
       "type": 8,
       "buildingId": 1983967,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5330403,
       "name": "KGXSP | BTP-002/IRV-002",
       "type": 8,
       "buildingId": 1983967,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5330499,
@@ -13460,7 +13462,7 @@
       "name": "EUS | LAS-002/AMB-001",
       "type": 5,
       "buildingId": 1984068,
-      "status": 5
+      "status": 2
     },
     {
       "id": 5330657,
@@ -14020,7 +14022,7 @@
       "name": "MBA | MET-003/IRV-002",
       "type": 8,
       "buildingId": 1987519,
-      "status": 4
+      "status": 2
     },
     {
       "id": 6290340,
@@ -14192,11 +14194,11 @@
     }
   ],
   "credits": {
-    "credits_user_current": 3576779,
-    "credits_user_total": 189471058,
-    "credits_alliance_current": 419762363,
-    "coins_user_current": 614,
-    "credits_alliance_total": 30672546571
+    "credits_user_current": 3727510,
+    "credits_user_total": 189637653,
+    "credits_alliance_current": 419901106,
+    "coins_user_current": 613,
+    "credits_alliance_total": 30675506789
   },
   "alliance": {
     "users": 1861,
