@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T12:37:18.046120+00:00",
+  "updatedAt": "2026-12-10T23:52:13.107299+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 25,
+    "durationSeconds": 24,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,11 +60,9 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1772,
+    "2": 1778,
     "4": 3,
-    "1": 4,
-    "7": 2,
-    "3": 1
+    "6": 1
   },
   "vehiclesByType": {
     "5": 690,
@@ -6189,21 +6187,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2429826,
-      "name": "Paulton Hospital  (MIU) (1-3617575955)",
-      "type": "Health Centre",
-      "typeId": 21,
-      "level": 5,
-      "lat": 51.29874962661729,
-      "lon": -2.4933505365978057,
-      "personnel": 200,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2701676,
       "name": "Cromer Ambulance Station ",
       "type": "Ambulance Station",
@@ -7881,6 +7864,21 @@
       "region": "South East",
       "dcId": 1844373,
       "dcName": "London FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2429826,
+      "name": "Paulton Hospital  (MIU) (1-3617575955)",
+      "type": "Health Centre",
+      "typeId": 21,
+      "level": 5,
+      "lat": 51.29874962661729,
+      "lon": -2.4933505365978057,
+      "personnel": 200,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
       "dcAssign": "api"
     },
     {
@@ -14562,15 +14560,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 1991333,
-    "credits_user_total": 190540690,
-    "credits_alliance_current": 420319717,
+    "credits_user_current": 1993233,
+    "credits_user_total": 190542802,
+    "credits_alliance_current": 420455885,
     "coins_user_current": 616,
-    "credits_alliance_total": 30683029236
+    "credits_alliance_total": 30686553648
   },
   "alliance": {
     "users": 1862,
-    "online": 6,
+    "online": 5,
     "rank": 9,
     "financeActive": true
   }
