@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T07:29:45.304466+00:00",
+  "updatedAt": "2026-12-12T23:51:38.146569+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 27,
+    "durationSeconds": 26,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,9 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1777,
-    "5": 2,
-    "4": 3
+    "2": 1780,
+    "6": 1,
+    "5": 1
   },
   "vehiclesByType": {
     "5": 690,
@@ -2509,6 +2509,21 @@
       "region": "Midlands",
       "dcId": 2692402,
       "dcName": "Greater Manchester FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2601003,
+      "name": "Calais Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 50.94134178407311,
+      "lon": 1.8916250200624523,
+      "personnel": 0,
+      "small": false,
+      "region": "Other / Overseas",
+      "dcId": 2649006,
+      "dcName": "France 🇫🇷 FCR ",
       "dcAssign": "api"
     },
     {
@@ -8962,21 +8977,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2601003,
-      "name": "Calais Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 0,
-      "lat": 50.94134178407311,
-      "lon": 1.8916250200624523,
-      "personnel": 0,
-      "small": false,
-      "region": "Other / Overseas",
-      "dcId": 2649006,
-      "dcName": "France 🇫🇷 FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2648325,
       "name": "Neath Ambulance Station",
       "type": "Ambulance Station",
@@ -14560,15 +14560,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2130144,
-    "credits_user_total": 190691471,
-    "credits_alliance_current": 420773319,
+    "credits_user_current": 2136267,
+    "credits_user_total": 190698276,
+    "credits_alliance_current": 420930797,
     "coins_user_current": 616,
-    "credits_alliance_total": 30694335975
+    "credits_alliance_total": 30697333988
   },
   "alliance": {
     "users": 1860,
-    "online": 2,
+    "online": 4,
     "rank": 9,
     "financeActive": true
   }
