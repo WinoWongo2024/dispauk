@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-14T04:14:45.215638+00:00",
+  "updatedAt": "2026-12-14T22:07:12.068682+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 21,
+    "durationSeconds": 27,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -22,7 +22,7 @@
     "dispatchCentres": 50,
     "allianceBuildings": 1199,
     "equipments": 15,
-    "missionTypes": 1070
+    "missionTypes": 1071
   },
   "stationsByType": {
     "Ambulance Station": 449,
@@ -60,9 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1780,
-    "6": 1,
-    "5": 1
+    "2": 1777,
+    "5": 2,
+    "4": 2,
+    "6": 1
   },
   "vehiclesByType": {
     "5": 690,
@@ -13828,7 +13829,7 @@
       "name": "EUS | LAS-002/AMB-001",
       "type": 5,
       "buildingId": 1984068,
-      "status": 2
+      "status": 5
     },
     {
       "id": 5330657,
@@ -14374,7 +14375,7 @@
       "name": "GWCH | CRS-001/CRV-002",
       "type": 57,
       "buildingId": 2041379,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6290331,
@@ -14560,15 +14561,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2193322,
-    "credits_user_total": 190760155,
-    "credits_alliance_current": 421203166,
-    "coins_user_current": 617,
-    "credits_alliance_total": 30703167263
+    "credits_user_current": 2306886,
+    "credits_user_total": 190885047,
+    "credits_alliance_current": 421391085,
+    "coins_user_current": 624,
+    "credits_alliance_total": 30707043973
   },
   "alliance": {
-    "users": 1860,
-    "online": 2,
+    "users": 1861,
+    "online": 6,
     "rank": 9,
     "financeActive": true
   }
