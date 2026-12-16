@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T07:55:07.573367+00:00",
+  "updatedAt": "2026-12-16T18:45:11.739217+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 21,
+    "durationSeconds": 29,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -27,13 +27,13 @@
   "stationsByType": {
     "Ambulance Station": 449,
     "Dispatch Centre": 50,
+    "Hospital": 22,
     "Fire Station": 60,
     "Health Centre": 2,
     "Police Station": 77,
     "HART Base": 8,
     "Type 37": 6,
     "Coastguard Station": 22,
-    "Hospital": 22,
     "Home Response / HRL": 48,
     "Helicopter Station": 3,
     "Workshop / RCC": 7,
@@ -61,8 +61,10 @@
   },
   "vehicleStatus": {
     "2": 1772,
-    "5": 6,
-    "4": 4
+    "1": 7,
+    "7": 1,
+    "3": 1,
+    "4": 1
   },
   "vehiclesByType": {
     "5": 690,
@@ -1957,6 +1959,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 1984392,
+      "name": "Alliance Hospital - St Mary’s Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.51711454186931,
+      "lon": -0.17422326377227623,
+      "personnel": 0,
+      "small": false,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2701616,
       "name": "East Sussex FCR",
       "type": "Dispatch Centre",
@@ -2239,21 +2256,6 @@
       "region": "Wales",
       "dcId": 2650384,
       "dcName": "Republic of Ireland (ROI) 🇮🇪",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2620355,
-      "name": "Leeds General Infirmary ",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 10,
-      "lat": 53.8023946581611,
-      "lon": -1.554507023226996,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -3067,6 +3069,21 @@
       "dcAssign": "self"
     },
     {
+      "id": 2325713,
+      "name": "Scarborough General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 4,
+      "lat": 54.28179980467448,
+      "lon": -0.4370821595078071,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2662984,
       "name": "RNLI Penarth",
       "type": "Lifeboat Station",
@@ -3079,6 +3096,21 @@
       "region": "Wales",
       "dcId": 2469519,
       "dcName": "𝙒𝙖𝙡𝙚𝙨 🏴󠁧󠁢󠁷󠁬󠁳󠁿 𝘾𝙮𝙢𝙧𝙪",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2330770,
+      "name": "Southampton General",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 1,
+      "lat": 50.93284454963561,
+      "lon": -1.4346149417334773,
+      "personnel": 0,
+      "small": false,
+      "region": "Other / Overseas",
+      "dcId": 2311778,
+      "dcName": "Hampshire DC",
       "dcAssign": "api"
     },
     {
@@ -3109,6 +3141,21 @@
       "region": "Midlands",
       "dcId": 2621062,
       "dcName": "Staffordshire DC",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2620355,
+      "name": "Leeds General Infirmary ",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 10,
+      "lat": 53.8023946581611,
+      "lon": -1.554507023226996,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -3442,21 +3489,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2390840,
-      "name": "Bath Police Station",
-      "type": "Police Station",
-      "typeId": 6,
-      "level": 19,
-      "lat": 51.3794051782381,
-      "lon": -2.3573133894477687,
-      "personnel": 200,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2311527,
       "name": "(YAS-002) Harrogate Ambulance station",
       "type": "Ambulance Station",
@@ -3770,6 +3802,21 @@
       "dcId": 2667692,
       "dcName": "Buckinghamshire FCR",
       "dcAssign": "self"
+    },
+    {
+      "id": 2390840,
+      "name": "Bath Police Station",
+      "type": "Police Station",
+      "typeId": 6,
+      "level": 19,
+      "lat": 51.3794051782381,
+      "lon": -2.3573133894477687,
+      "personnel": 200,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
+      "dcAssign": "api"
     },
     {
       "id": 2652883,
@@ -5029,21 +5076,6 @@
       "region": "Midlands",
       "dcId": 2667691,
       "dcName": "Northamptonshire FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2325713,
-      "name": "Scarborough General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 4,
-      "lat": 54.28179980467448,
-      "lon": -0.4370821595078071,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -8302,21 +8334,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 1984392,
-      "name": "Alliance Hospital - St Mary’s Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.51711454186931,
-      "lon": -0.17422326377227623,
-      "personnel": 0,
-      "small": false,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2774177,
       "name": "Stretford Police Station",
       "type": "Police Station",
@@ -9532,21 +9549,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2330770,
-      "name": "Southampton General",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 1,
-      "lat": 50.93284454963561,
-      "lon": -1.4346149417334773,
-      "personnel": 0,
-      "small": false,
-      "region": "Other / Overseas",
-      "dcId": 2311778,
-      "dcName": "Hampshire DC",
-      "dcAssign": "api"
-    },
-    {
       "id": 2701866,
       "name": "Fakenham Ambulance Station ",
       "type": "Ambulance Station",
@@ -9817,21 +9819,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2390847,
-      "name": "Royal United Hospital (RUH)",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.39141658271086,
-      "lon": -2.3916416733188,
-      "personnel": 0,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2642429,
       "name": "Helston Ambulance Station ",
       "type": "Ambulance Station",
@@ -9844,6 +9831,21 @@
       "region": "South West",
       "dcId": 2638184,
       "dcName": "Cornwall FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2390847,
+      "name": "Royal United Hospital (RUH)",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.39141658271086,
+      "lon": -2.3916416733188,
+      "personnel": 0,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
       "dcAssign": "api"
     },
     {
@@ -13898,7 +13900,7 @@
       "name": "THML | MET-007/IRV-001",
       "type": 8,
       "buildingId": 1984600,
-      "status": 2
+      "status": 1
     },
     {
       "id": 5332267,
@@ -14560,15 +14562,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2437255,
-    "credits_user_total": 191029353,
-    "credits_alliance_current": 421702890,
-    "coins_user_current": 623,
-    "credits_alliance_total": 30713183590
+    "credits_user_current": 2641952,
+    "credits_user_total": 191255941,
+    "credits_alliance_current": 421858130,
+    "coins_user_current": 622,
+    "credits_alliance_total": 30715662109
   },
   "alliance": {
     "users": 1861,
-    "online": 3,
+    "online": 4,
     "rank": 9,
     "financeActive": true
   }
