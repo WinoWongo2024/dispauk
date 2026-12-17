@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T18:45:11.739217+00:00",
+  "updatedAt": "2026-12-17T00:47:51.607965+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 29,
+    "durationSeconds": 22,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -29,7 +29,6 @@
     "Dispatch Centre": 50,
     "Hospital": 22,
     "Fire Station": 60,
-    "Health Centre": 2,
     "Police Station": 77,
     "HART Base": 8,
     "Type 37": 6,
@@ -44,6 +43,7 @@
     "SAR Resource Centre": 1,
     "GP Surgery": 3,
     "Mountain Rescue": 5,
+    "Health Centre": 2,
     "Coastguard CRH": 3,
     "Fire Station (Large)": 1,
     "Bomb Disposal": 4,
@@ -60,11 +60,12 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1772,
-    "1": 7,
-    "7": 1,
-    "3": 1,
-    "4": 1
+    "2": 1744,
+    "3": 11,
+    "4": 24,
+    "6": 1,
+    "1": 1,
+    "7": 1
   },
   "vehiclesByType": {
     "5": 690,
@@ -2122,21 +2123,6 @@
       "dcId": 2714323,
       "dcName": "Essex FCR",
       "dcAssign": "self"
-    },
-    {
-      "id": 2333227,
-      "name": "The health centre Starbeck",
-      "type": "Health Centre",
-      "typeId": 21,
-      "level": 2,
-      "lat": 53.99651665380682,
-      "lon": -1.5082697214037528,
-      "personnel": 200,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
-      "dcAssign": "api"
     },
     {
       "id": 2662786,
@@ -7296,6 +7282,21 @@
       "region": "North",
       "dcId": 2692402,
       "dcName": "Greater Manchester FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2333227,
+      "name": "The health centre Starbeck",
+      "type": "Health Centre",
+      "typeId": 21,
+      "level": 2,
+      "lat": 53.99651665380682,
+      "lon": -1.5082697214037528,
+      "personnel": 200,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -13900,14 +13901,14 @@
       "name": "THML | MET-007/IRV-001",
       "type": 8,
       "buildingId": 1984600,
-      "status": 1
+      "status": 3
     },
     {
       "id": 5332267,
       "name": "THML | MET-007/IRV-002",
       "type": 8,
       "buildingId": 1984600,
-      "status": 2
+      "status": 3
     },
     {
       "id": 5332349,
@@ -14562,11 +14563,11 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2641952,
-    "credits_user_total": 191255941,
-    "credits_alliance_current": 421858130,
-    "coins_user_current": 622,
-    "credits_alliance_total": 30715662109
+    "credits_user_current": 2658226,
+    "credits_user_total": 191272801,
+    "credits_alliance_current": 421942325,
+    "coins_user_current": 623,
+    "credits_alliance_total": 30717225213
   },
   "alliance": {
     "users": 1861,
