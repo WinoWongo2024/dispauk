@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:36:44.917919+00:00",
+  "updatedAt": "2026-12-17T23:27:18.983126+00:00",
   "source": "missionchief.co.uk",
   "sync": {
     "durationSeconds": 25,
@@ -62,7 +62,7 @@
   "vehicleStatus": {
     "2": 1775,
     "6": 1,
-    "4": 6
+    "1": 6
   },
   "vehiclesByType": {
     "5": 690,
@@ -14560,11 +14560,11 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2705825,
-    "credits_user_total": 191325691,
-    "credits_alliance_current": 422148369,
+    "credits_user_current": 2711225,
+    "credits_user_total": 191331691,
+    "credits_alliance_current": 422200964,
     "coins_user_current": 623,
-    "credits_alliance_total": 30720704392
+    "credits_alliance_total": 30721662897
   },
   "alliance": {
     "users": 1861,
