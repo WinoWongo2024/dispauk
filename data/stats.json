@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T06:58:18.478104+00:00",
+  "updatedAt": "2026-12-17T14:10:12.692175+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 22,
+    "durationSeconds": 26,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,9 @@
     "London & South": 38
   },
   "vehicleStatus": {
-    "2": 1748,
-    "4": 33,
-    "6": 1
+    "2": 1770,
+    "1": 4,
+    "4": 8
   },
   "vehiclesByType": {
     "5": 690,
@@ -14560,15 +14560,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2661532,
-    "credits_user_total": 191276475,
-    "credits_alliance_current": 421999143,
+    "credits_user_current": 2702477,
+    "credits_user_total": 191321971,
+    "credits_alliance_current": 422030734,
     "coins_user_current": 623,
-    "credits_alliance_total": 30718157596
+    "credits_alliance_total": 30718762679
   },
   "alliance": {
     "users": 1861,
-    "online": 2,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
