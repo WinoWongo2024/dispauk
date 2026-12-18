@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T16:43:35.562941+00:00",
+  "updatedAt": "2026-12-18T20:59:47.479962+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 27,
+    "durationSeconds": 23,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -44,8 +44,8 @@
     "Police Aviation": 3,
     "Police Academy": 1,
     "SAR Resource Centre": 1,
-    "Health Centre": 2,
     "GP Surgery": 3,
+    "Health Centre": 2,
     "Fire Station (Large)": 1,
     "Custody Suite": 1
   },
@@ -60,7 +60,8 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1782,
+    "2": 1781,
+    "6": 1,
     "5": 4,
     "4": 6
   },
@@ -6472,21 +6473,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2333227,
-      "name": "The health centre Starbeck",
-      "type": "Health Centre",
-      "typeId": 21,
-      "level": 2,
-      "lat": 53.99651665380682,
-      "lon": -1.5082697214037528,
-      "personnel": 200,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 1984600,
       "name": "(MET-007) Tower Hamlets Station",
       "type": "Police Station",
@@ -7715,6 +7701,21 @@
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
       "dcAssign": "self"
+    },
+    {
+      "id": 2333227,
+      "name": "The health centre Starbeck",
+      "type": "Health Centre",
+      "typeId": 21,
+      "level": 2,
+      "lat": 53.99651665380682,
+      "lon": -1.5082697214037528,
+      "personnel": 200,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
     },
     {
       "id": 2318596,
@@ -14577,13 +14578,13 @@
   "credits": {
     "credits_user_current": 54685,
     "credits_user_total": 191612084,
-    "credits_alliance_current": 422449322,
+    "credits_alliance_current": 422471466,
     "coins_user_current": 424,
-    "credits_alliance_total": 30724999980
+    "credits_alliance_total": 30726202698
   },
   "alliance": {
     "users": 1861,
-    "online": 5,
+    "online": 7,
     "rank": 9,
     "financeActive": true
   }
