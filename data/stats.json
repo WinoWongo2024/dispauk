@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T11:00:14.558483+00:00",
+  "updatedAt": "2026-12-18T16:43:35.562941+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 22,
+    "durationSeconds": 27,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -16,9 +16,9 @@
     "einsaetze": true
   },
   "totals": {
-    "stations": 793,
-    "units": 1782,
-    "personnel": 91149,
+    "stations": 794,
+    "units": 1792,
+    "personnel": 91159,
     "dispatchCentres": 50,
     "allianceBuildings": 1199,
     "equipments": 15,
@@ -29,7 +29,7 @@
     "HART Base": 8,
     "Dispatch Centre": 50,
     "Mountain Rescue": 5,
-    "Hospital": 22,
+    "Hospital": 23,
     "Fire Station": 60,
     "Police Station": 77,
     "Type 37": 6,
@@ -44,15 +44,15 @@
     "Police Aviation": 3,
     "Police Academy": 1,
     "SAR Resource Centre": 1,
-    "GP Surgery": 3,
     "Health Centre": 2,
+    "GP Surgery": 3,
     "Fire Station (Large)": 1,
     "Custody Suite": 1
   },
   "stationsByRegion": {
     "North": 149,
     "South West": 236,
-    "Midlands": 130,
+    "Midlands": 131,
     "Other / Overseas": 75,
     "South East": 106,
     "London & South": 38,
@@ -60,12 +60,12 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1756,
-    "4": 18,
-    "5": 8
+    "2": 1782,
+    "5": 4,
+    "4": 6
   },
   "vehiclesByType": {
-    "5": 690,
+    "5": 700,
     "8": 168,
     "17": 76,
     "10": 54,
@@ -100,7 +100,7 @@
     "stationsMissingName": 0,
     "stationsMissingCoords": 0,
     "duplicateStationIds": 0,
-    "dcAssignedFromApi": 739,
+    "dcAssignedFromApi": 740,
     "dcAssignedNearest": 4,
     "dispatchCentres": 50,
     "ok": true
@@ -456,8 +456,8 @@
       "lat": 53.48851565963853,
       "lon": -2.2441158576239753,
       "level": 0,
-      "stationCount": 21,
-      "personnel": 821,
+      "stationCount": 22,
+      "personnel": 831,
       "coverageRadiusM": 24991,
       "coveragePolygon": [
         [
@@ -2119,6 +2119,21 @@
       "region": "North",
       "dcId": 2692392,
       "dcName": "Lancashire FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2785338,
+      "name": "Manchester Royal Infimary",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 53.46128448937599,
+      "lon": -2.2248630051172658,
+      "personnel": 0,
+      "small": false,
+      "region": "Midlands",
+      "dcId": 2692402,
+      "dcName": "Greater Manchester FCR",
       "dcAssign": "api"
     },
     {
@@ -6457,6 +6472,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2333227,
+      "name": "The health centre Starbeck",
+      "type": "Health Centre",
+      "typeId": 21,
+      "level": 2,
+      "lat": 53.99651665380682,
+      "lon": -1.5082697214037528,
+      "personnel": 200,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 1984600,
       "name": "(MET-007) Tower Hamlets Station",
       "type": "Police Station",
@@ -8329,21 +8359,6 @@
       "region": "Midlands",
       "dcId": 2714310,
       "dcName": "Cambridgeshire FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2333227,
-      "name": "The health centre Starbeck",
-      "type": "Health Centre",
-      "typeId": 21,
-      "level": 2,
-      "lat": 53.99651665380682,
-      "lon": -1.5082697214037528,
-      "personnel": 200,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -12371,11 +12386,11 @@
       "name": "Manchester Central Ambulance Station",
       "type": "Ambulance Station",
       "typeId": 2,
-      "level": 0,
+      "level": 10,
       "lat": 53.4638688,
       "lon": -2.2249607,
-      "personnel": 15,
-      "small": true,
+      "personnel": 25,
+      "small": false,
       "region": "Midlands",
       "dcId": 2692402,
       "dcName": "Greater Manchester FCR",
@@ -14024,7 +14039,7 @@
       "name": "HMC | M2XN/IRV-001",
       "type": 8,
       "buildingId": 1988488,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5342848,
@@ -14157,7 +14172,7 @@
       "name": "HMC | M2XN/IRV-002",
       "type": 8,
       "buildingId": 1988488,
-      "status": 4
+      "status": 2
     },
     {
       "id": 5921429,
@@ -14192,7 +14207,7 @@
       "name": "HPS | M2XN/IRV-001",
       "type": 8,
       "buildingId": 2311530,
-      "status": 4
+      "status": 2
     },
     {
       "id": 6269475,
@@ -14560,15 +14575,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 2786660,
-    "credits_user_total": 191414270,
-    "credits_alliance_current": 422327333,
-    "coins_user_current": 622,
-    "credits_alliance_total": 30723510117
+    "credits_user_current": 54685,
+    "credits_user_total": 191612084,
+    "credits_alliance_current": 422449322,
+    "coins_user_current": 424,
+    "credits_alliance_total": 30724999980
   },
   "alliance": {
     "users": 1861,
-    "online": 3,
+    "online": 5,
     "rank": 9,
     "financeActive": true
   }
