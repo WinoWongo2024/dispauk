@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T04:40:35.833235+00:00",
+  "updatedAt": "2026-12-18T11:00:14.558483+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 26,
+    "durationSeconds": 22,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,8 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1755,
+    "2": 1756,
     "4": 18,
-    "6": 1,
     "5": 8
   },
   "vehiclesByType": {
@@ -14563,13 +14562,13 @@
   "credits": {
     "credits_user_current": 2786660,
     "credits_user_total": 191414270,
-    "credits_alliance_current": 422295585,
+    "credits_alliance_current": 422327333,
     "coins_user_current": 622,
-    "credits_alliance_total": 30723038891
+    "credits_alliance_total": 30723510117
   },
   "alliance": {
     "users": 1861,
-    "online": 2,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
