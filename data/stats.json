@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T12:45:41.361578+00:00",
+  "updatedAt": "2026-12-21T21:32:56.384525+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 24,
+    "durationSeconds": 25,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -29,8 +29,8 @@
     "HART Base": 8,
     "Dispatch Centre": 50,
     "Mountain Rescue": 5,
-    "Hospital": 23,
     "Fire Station": 60,
+    "Hospital": 23,
     "Police Station": 77,
     "Coastguard Station": 22,
     "Home Response / HRL": 48,
@@ -60,7 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1792
+    "2": 1754,
+    "6": 1,
+    "4": 35,
+    "5": 2
   },
   "vehiclesByType": {
     "5": 700,
@@ -1953,21 +1956,6 @@
       "dcId": 2701608,
       "dcName": "Kent FCR",
       "dcAssign": "self"
-    },
-    {
-      "id": 1984392,
-      "name": "Alliance Hospital - St Mary’s Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.51711454186931,
-      "lon": -0.17422326377227623,
-      "personnel": 0,
-      "small": false,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
-      "dcAssign": "api"
     },
     {
       "id": 2701616,
@@ -8135,6 +8123,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 1984392,
+      "name": "Alliance Hospital - St Mary’s Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.51711454186931,
+      "lon": -0.17422326377227623,
+      "personnel": 0,
+      "small": false,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2714334,
       "name": "Haverhill Ambulance Station ",
       "type": "Ambulance Station",
@@ -11128,7 +11131,7 @@
       "lat": 53.233722010663875,
       "lon": -1.42593391323988,
       "personnel": 143,
-      "small": true,
+      "small": false,
       "region": "Midlands",
       "dcId": 2621011,
       "dcName": "Derbyshire DC",
@@ -14573,11 +14576,11 @@
     }
   ],
   "credits": {
-    "credits_user_current": 94046,
-    "credits_user_total": 191652559,
-    "credits_alliance_current": 422881028,
-    "coins_user_current": 426,
-    "credits_alliance_total": 30735339559
+    "credits_user_current": 171511,
+    "credits_user_total": 191738258,
+    "credits_alliance_current": 422978843,
+    "coins_user_current": 410,
+    "credits_alliance_total": 30737702774
   },
   "alliance": {
     "users": 1861,
