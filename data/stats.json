@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T03:09:15.105881+00:00",
+  "updatedAt": "2026-12-22T11:10:41.165230+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 26,
+    "durationSeconds": 29,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,10 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1754,
-    "6": 1,
-    "4": 35,
-    "5": 2
+    "2": 1756,
+    "5": 6,
+    "4": 28,
+    "1": 2
   },
   "vehiclesByType": {
     "5": 700,
@@ -2813,6 +2813,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2325713,
+      "name": "Scarborough General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 4,
+      "lat": 54.28179980467448,
+      "lon": -0.4370821595078071,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2462419,
       "name": "Avon-Somerset Kingswood",
       "type": "Fire Station",
@@ -3020,21 +3035,6 @@
       "region": "Midlands",
       "dcId": 2692402,
       "dcName": "Greater Manchester FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2325713,
-      "name": "Scarborough General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 4,
-      "lat": 54.28179980467448,
-      "lon": -0.4370821595078071,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
       "dcAssign": "api"
     },
     {
@@ -14576,15 +14576,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 171511,
-    "credits_user_total": 191738258,
-    "credits_alliance_current": 423003910,
-    "coins_user_current": 410,
-    "credits_alliance_total": 30738404785
+    "credits_user_current": 183896,
+    "credits_user_total": 191751540,
+    "credits_alliance_current": 423030101,
+    "coins_user_current": 409,
+    "credits_alliance_total": 30738851333
   },
   "alliance": {
     "users": 1861,
-    "online": 2,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
