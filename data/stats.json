@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T19:50:57.112709+00:00",
+  "updatedAt": "2026-12-24T00:02:30.438961+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 28,
+    "durationSeconds": 26,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,9 +60,11 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1787,
-    "4": 1,
+    "2": 1740,
+    "4": 35,
+    "3": 10,
     "6": 1,
+    "7": 3,
     "5": 3
   },
   "vehiclesByType": {
@@ -14243,14 +14245,14 @@
       "name": "STHPGS | SCAS-001/AMB-001",
       "type": 5,
       "buildingId": 2311779,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6270703,
       "name": "STHPGS | SCAS-001/AMB-002",
       "type": 5,
       "buildingId": 2311779,
-      "status": 2
+      "status": 3
     },
     {
       "id": 6270739,
@@ -14271,28 +14273,28 @@
       "name": "SMPC | HPS-001/IRV-001",
       "type": 8,
       "buildingId": 2312174,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272172,
       "name": "SMPC | HPS-001/IRV-002",
       "type": 8,
       "buildingId": 2312174,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272673,
       "name": "SHPTCFS | HFS-001/WL-001",
       "type": 0,
       "buildingId": 2312349,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272676,
       "name": "SHPTCFS | HFS-001/WL-002",
       "type": 0,
       "buildingId": 2312349,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272808,
@@ -14306,14 +14308,14 @@
       "name": "STMRYFS | HFS-003/WL-001",
       "type": 0,
       "buildingId": 2312409,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272831,
       "name": "STMRYFS | HFS-003/RSU-001",
       "type": 4,
       "buildingId": 2312409,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272842,
@@ -14334,7 +14336,7 @@
       "name": "PW | HPS-002/IRV-001",
       "type": 8,
       "buildingId": 2312445,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272949,
@@ -14348,7 +14350,7 @@
       "name": "Fire Officer",
       "type": 3,
       "buildingId": 2312456,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6272993,
@@ -14488,7 +14490,7 @@
       "name": "TTNPS | HPS-004/IRV-001",
       "type": 8,
       "buildingId": 2318739,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6290887,
@@ -14509,7 +14511,7 @@
       "name": "SHLYPS | HPS-005/IRV-001",
       "type": 8,
       "buildingId": 2318780,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6290918,
@@ -14530,14 +14532,14 @@
       "name": "SWYG | HPS-006/IRV-001",
       "type": 8,
       "buildingId": 2318783,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6290923,
       "name": "Fire Officer",
       "type": 3,
       "buildingId": 2318784,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6292256,
@@ -14572,19 +14574,19 @@
       "name": "ELGH | HFS-004/CARP-001",
       "type": 17,
       "buildingId": 2319651,
-      "status": 2
+      "status": 4
     }
   ],
   "credits": {
-    "credits_user_current": 362852,
-    "credits_user_total": 191949504,
-    "credits_alliance_current": 423168696,
+    "credits_user_current": 374950,
+    "credits_user_total": 191962954,
+    "credits_alliance_current": 423219497,
     "coins_user_current": 404,
-    "credits_alliance_total": 30743386372
+    "credits_alliance_total": 30744425006
   },
   "alliance": {
     "users": 1861,
-    "online": 4,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
