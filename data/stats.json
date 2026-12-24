@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T07:11:16.891648+00:00",
+  "updatedAt": "2026-12-24T15:31:53.527762+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 23,
+    "durationSeconds": 24,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -28,9 +28,9 @@
     "Ambulance Station": 449,
     "HART Base": 8,
     "Dispatch Centre": 50,
+    "Hospital": 23,
     "Mountain Rescue": 5,
     "Fire Station": 60,
-    "Hospital": 23,
     "Police Station": 77,
     "Search & Rescue HQ": 7,
     "Coastguard Station": 22,
@@ -1909,6 +1909,21 @@
       "dcId": 2652889,
       "dcName": "Netherlands 🇳🇱 FCR",
       "dcAssign": "self"
+    },
+    {
+      "id": 2390847,
+      "name": "Royal United Hospital (RUH)",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.39141658271086,
+      "lon": -2.3916416733188,
+      "personnel": 0,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
+      "dcAssign": "api"
     },
     {
       "id": 2662978,
@@ -10521,21 +10536,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2390847,
-      "name": "Royal United Hospital (RUH)",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.39141658271086,
-      "lon": -2.3916416733188,
-      "personnel": 0,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2650941,
       "name": "Oswestry Ambulance Station",
       "type": "Ambulance Station",
@@ -14574,11 +14574,11 @@
     }
   ],
   "credits": {
-    "credits_user_current": 446059,
-    "credits_user_total": 192041467,
-    "credits_alliance_current": 423250066,
+    "credits_user_current": 497941,
+    "credits_user_total": 192099145,
+    "credits_alliance_current": 423303772,
     "coins_user_current": 406,
-    "credits_alliance_total": 30744912130
+    "credits_alliance_total": 30745932147
   },
   "alliance": {
     "users": 1861,
