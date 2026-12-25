@@ -2,23 +2,20 @@
 (function () {
   function now() { return new Date(); }
 
-  /* Snow progress: peak 25 Dec noon, fade to 0 by 30 Dec 23:59, then off */
   function getSnowIntensity() {
     var n = now();
     var y = n.getFullYear();
     var peak = new Date(y, 11, 25, 12, 0, 0);
-    var fadeEnd = new Date(y, 11, 31, 0, 0, 0); // midnight 31 Dec = end of 30 Dec
+    var fadeEnd = new Date(y, 11, 31, 0, 0, 0);
     if (n >= fadeEnd) return 0;
     if (n <= peak) {
       var start = new Date(y, 10, 15, 0, 0, 0);
       if (n < start) return 0;
       return Math.max(0, Math.min(1, (n - start) / (peak - start)));
     }
-    // Fade linearly from peak (1) to fadeEnd (0)
     return Math.max(0, 1 - (n - peak) / (fadeEnd - peak));
   }
 
-  /* Fireworks active from 1 Jan 00:00 for ~4 days */
   function fireworksActive() {
     var n = now();
     var y = n.getFullYear();
@@ -81,7 +78,6 @@
     var tier = Math.min(5, Math.max(1, Math.ceil(intensity * 5)));
     root.setAttribute("data-xmas", String(tier));
     root.style.setProperty("--xmas", String(intensity.toFixed(3)));
-
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!layer) {
       layer = document.createElement("div");
@@ -114,14 +110,12 @@
     var ctx = canvas.getContext("2d");
     var particles = [];
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
     function resize() {
       canvas.width = window.innerWidth;
       canvas.height = window.innerHeight;
     }
     resize();
     window.addEventListener("resize", resize);
-
     function burst() {
       if (reduce) return;
       var x = Math.random() * canvas.width * 0.8 + canvas.width * 0.1;
@@ -132,43 +126,69 @@
       for (var i = 0; i < count; i++) {
         var angle = (Math.PI * 2 * i) / count;
         var speed = 1.2 + Math.random() * 2.8;
-        particles.push({
-          x: x, y: y,
-          vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed,
-          life: 1,
-          color: color,
-          size: 1.2 + Math.random() * 1.5
-        });
+        particles.push({ x: x, y: y, vx: Math.cos(angle) * speed, vy: Math.sin(angle) * speed, life: 1, color: color, size: 1.2 + Math.random() * 1.5 });
       }
     }
-
     var lastBurst = 0;
     function frame(t) {
       if (!document.getElementById("ny-fireworks")) return;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      if (!reduce && t - lastBurst > 900 + Math.random() * 1200) {
-        burst();
-        lastBurst = t;
-      }
+      if (!reduce && t - lastBurst > 900 + Math.random() * 1200) { burst(); lastBurst = t; }
       for (var i = particles.length - 1; i >= 0; i--) {
         var p = particles[i];
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.02;
-        p.life -= 0.012;
+        p.x += p.vx; p.y += p.vy; p.vy += 0.02; p.life -= 0.012;
         if (p.life <= 0) { particles.splice(i, 1); continue; }
-        ctx.globalAlpha = p.life;
-        ctx.fillStyle = p.color;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.globalAlpha = p.life; ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
       }
       ctx.globalAlpha = 1;
       requestAnimationFrame(frame);
     }
     requestAnimationFrame(frame);
     if (!reduce) setTimeout(burst, 400);
+  }
+
+  var MAINT_START = new Date(2026, 11, 26, 0, 0, 0);
+  var MAINT_END = new Date(2027, 0, 7, 23, 59, 59);
+
+  function updateMaintenance() {
+    try {
+      var card = document.getElementById("maintenance-countdown");
+      var notice = document.getElementById("maintenance-notice");
+      if (!card || !notice) return;
+      var n = now();
+      var note = card.querySelector("[data-mt-note]");
+      var dEl = card.querySelector("[data-mt-days]");
+      var hEl = card.querySelector("[data-mt-hours]");
+      var mEl = card.querySelector("[data-mt-mins]");
+      var sEl = card.querySelector("[data-mt-secs]");
+      var label = card.querySelector(".countdown-label");
+      if (n >= MAINT_END) { notice.hidden = true; return; }
+      notice.hidden = false;
+      var diff;
+      if (n < MAINT_START) {
+        diff = MAINT_START.getTime() - n.getTime();
+        if (label) label.textContent = "Until site closes";
+        if (note) note.textContent = "Closes 26 December 2026 at 00:00";
+      } else {
+        diff = MAINT_END.getTime() - n.getTime();
+        if (label) label.textContent = "Until site reopens";
+        if (note) note.textContent = "Reopens 8 January 2027";
+      }
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor(diff / 3600000) % 24;
+      var mins = Math.floor(diff / 60000) % 60;
+      var secs = Math.floor(diff / 1000) % 60;
+      if (dEl) dEl.textContent = String(days);
+      if (hEl) hEl.textContent = pad2(hours);
+      if (mEl) mEl.textContent = pad2(mins);
+      if (sEl) sEl.textContent = pad2(secs);
+    } catch (e) {}
+  }
+
+  function initMaintenance() {
+    updateMaintenance();
+    setInterval(updateMaintenance, 1000);
   }
 
   function init() {
@@ -183,6 +203,7 @@
       initSnow(getSnowIntensity());
       initFireworks();
       initCountdown();
+      initMaintenance();
     } catch (e) {}
   }
 
