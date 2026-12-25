@@ -71,7 +71,6 @@ html[data-xmas] .logo-mark { position: relative; }
   100% { transform: translate3d(10px, 108vh, 0); opacity: 0; }
 }
 
-/* New Year fireworks canvas */
 #ny-fireworks {
   position: fixed;
   inset: 0;
@@ -81,7 +80,6 @@ html[data-xmas] .logo-mark { position: relative; }
   height: 100%;
 }
 
-/* Modern festive countdown */
 .countdown-card {
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(12px);
@@ -140,3 +138,23 @@ html[data-xmas] .logo-mark { position: relative; }
   #xmas-snow { opacity: 0.12; }
   #ny-fireworks { display: none; }
 }
+
+/* Maintenance notice */
+.maintenance-notice {
+  margin: 16px 0 8px;
+  padding: 14px 16px;
+  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: 12px;
+  max-width: 480px;
+}
+.maintenance-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.maintenance-badge {
+  font-size: 0.65rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; padding: 3px 7px; border-radius: 999px;
+  background: rgba(245, 158, 11, 0.2); color: #fcd34d;
+}
+.maintenance-title { font-weight: 600; font-size: 0.92rem; }
+.maintenance-text { font-size: 0.84rem; color: var(--text-muted, #9aadc2); margin: 0 0 10px; }
+.maintenance-countdown { margin: 0; max-width: none; }
+.maintenance-countdown .countdown-label { color: #fbbf24; }
