@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26T16:06:22.520253+00:00",
+  "updatedAt": "2026-12-26T20:41:22.355521+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 34,
+    "durationSeconds": 27,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -17,11 +17,11 @@
   },
   "totals": {
     "stations": 794,
-    "units": 1792,
+    "units": 1793,
     "personnel": 95227,
     "dispatchCentres": 50,
     "allianceBuildings": 1199,
-    "equipments": 15,
+    "equipments": 16,
     "missionTypes": 1072
   },
   "stationsByType": {
@@ -60,8 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1788,
-    "4": 4
+    "2": 1780,
+    "4": 10,
+    "1": 2,
+    "6": 1
   },
   "vehiclesByType": {
     "5": 700,
@@ -72,8 +74,8 @@
     "0": 30,
     "20": 27,
     "12": 27,
+    "4": 26,
     "13": 25,
-    "4": 25,
     "57": 25,
     "81": 21,
     "34": 19,
@@ -1969,6 +1971,21 @@
       "dcId": 2701608,
       "dcName": "Kent FCR",
       "dcAssign": "self"
+    },
+    {
+      "id": 2330766,
+      "name": "Alliance Hospital - St Thomas Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.49882104927478,
+      "lon": -0.11859392142196024,
+      "personnel": 0,
+      "small": false,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
+      "dcAssign": "api"
     },
     {
       "id": 2701616,
@@ -7075,7 +7092,7 @@
       "name": "Corsham fire station",
       "type": "Fire Station",
       "typeId": 0,
-      "level": 2,
+      "level": 7,
       "lat": 51.4312083,
       "lon": -2.1876938,
       "personnel": 200,
@@ -10806,21 +10823,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2330766,
-      "name": "Alliance Hospital - St Thomas Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.49882104927478,
-      "lon": -0.11859392142196024,
-      "personnel": 0,
-      "small": false,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2652883,
       "name": "Koksijde Ambulance Station",
       "type": "Ambulance Station",
@@ -13751,7 +13753,7 @@
       "name": "CoW | LAS-001/AMB-001",
       "type": 5,
       "buildingId": 1844375,
-      "status": 2
+      "status": 4
     },
     {
       "id": 4926753,
@@ -13898,7 +13900,7 @@
       "name": "WSTM’R | RNLI-001/4×4-001",
       "type": 66,
       "buildingId": 1984410,
-      "status": 2
+      "status": 1
     },
     {
       "id": 5331712,
@@ -14574,15 +14576,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 515541,
-    "credits_user_total": 192117145,
-    "credits_alliance_current": 423712778,
-    "coins_user_current": 407,
-    "credits_alliance_total": 30756667475
+    "credits_user_current": 22779,
+    "credits_user_total": 192193474,
+    "credits_alliance_current": 423756814,
+    "coins_user_current": 381,
+    "credits_alliance_total": 30757962951
   },
   "alliance": {
-    "users": 1861,
-    "online": 3,
+    "users": 1862,
+    "online": 9,
     "rank": 9,
     "financeActive": true
   }
