@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:30:12.806494+00:00",
+  "updatedAt": "2026-12-27T23:35:48.701803+00:00",
   "source": "missionchief.co.uk",
   "sync": {
     "durationSeconds": 28,
@@ -16,7 +16,7 @@
     "einsaetze": true
   },
   "totals": {
-    "stations": 794,
+    "stations": 795,
     "units": 1793,
     "personnel": 95735,
     "dispatchCentres": 50,
@@ -28,7 +28,7 @@
     "Ambulance Station": 449,
     "HART Base": 8,
     "Dispatch Centre": 50,
-    "Hospital": 23,
+    "Hospital": 24,
     "Mountain Rescue": 5,
     "Fire Station": 60,
     "Police Station": 77,
@@ -56,15 +56,14 @@
     "South East": 106,
     "South West": 236,
     "Wales": 55,
-    "London & South": 38,
+    "London & South": 39,
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1771,
+    "2": 1782,
+    "4": 6,
     "6": 1,
-    "3": 6,
-    "4": 14,
-    "5": 1
+    "5": 4
   },
   "vehiclesByType": {
     "5": 700,
@@ -102,7 +101,7 @@
     "stationsMissingName": 0,
     "stationsMissingCoords": 0,
     "duplicateStationIds": 0,
-    "dcAssignedFromApi": 740,
+    "dcAssignedFromApi": 741,
     "dcAssignedNearest": 4,
     "dispatchCentres": 50,
     "ok": true
@@ -1041,6 +1040,31 @@
       "region": "North"
     },
     {
+      "id": 2659464,
+      "name": "Berkshire",
+      "lat": 51.450610971372114,
+      "lon": -0.9862098792154756,
+      "level": 0,
+      "stationCount": 7,
+      "personnel": 584,
+      "coverageRadiusM": 30638,
+      "coveragePolygon": [
+        [
+          51.369508358442914,
+          -0.7783894315549303
+        ],
+        [
+          51.51748150026516,
+          -0.578726613403166
+        ],
+        [
+          51.40762161176569,
+          -1.318489188386671
+        ]
+      ],
+      "region": "London & South"
+    },
+    {
       "id": 2649006,
       "name": "France 🇫🇷 FCR ",
       "lat": 48.8381094548902,
@@ -1175,31 +1199,6 @@
         ]
       ],
       "region": "Other / Overseas"
-    },
-    {
-      "id": 2659464,
-      "name": "Berkshire",
-      "lat": 51.450610971372114,
-      "lon": -0.9862098792154756,
-      "level": 0,
-      "stationCount": 6,
-      "personnel": 584,
-      "coverageRadiusM": 30638,
-      "coveragePolygon": [
-        [
-          51.369508358442914,
-          -0.7783894315549303
-        ],
-        [
-          51.51748150026516,
-          -0.578726613403166
-        ],
-        [
-          51.40762161176569,
-          -1.318489188386671
-        ]
-      ],
-      "region": "London & South"
     },
     {
       "id": 2714310,
@@ -3891,6 +3890,21 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2792303,
+      "name": "Royal Berkshire Hospital ",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 0,
+      "lat": 51.449147220643034,
+      "lon": -0.9577767056007148,
+      "personnel": 0,
+      "small": false,
+      "region": "London & South",
+      "dcId": 2659464,
+      "dcName": "Berkshire",
       "dcAssign": "api"
     },
     {
@@ -14118,7 +14132,7 @@
       "name": "GWCH | CRS-001/CRV-001",
       "type": 57,
       "buildingId": 2041379,
-      "status": 2
+      "status": 4
     },
     {
       "id": 5489715,
@@ -14577,15 +14591,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 149001,
-    "credits_user_total": 192331793,
-    "credits_alliance_current": 423942075,
-    "coins_user_current": 379,
-    "credits_alliance_total": 30762360694
+    "credits_user_current": 47153,
+    "credits_user_total": 192440855,
+    "credits_alliance_current": 424026977,
+    "coins_user_current": 354,
+    "credits_alliance_total": 30764214368
   },
   "alliance": {
     "users": 1861,
-    "online": 4,
+    "online": 6,
     "rank": 9,
     "financeActive": true
   }
