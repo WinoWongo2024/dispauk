@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:41:22.355521+00:00",
+  "updatedAt": "2026-12-27T00:26:47.406858+00:00",
   "source": "missionchief.co.uk",
   "sync": {
     "durationSeconds": 27,
@@ -60,10 +60,9 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1780,
-    "4": 10,
-    "1": 2,
-    "6": 1
+    "2": 1783,
+    "6": 1,
+    "4": 9
   },
   "vehiclesByType": {
     "5": 700,
@@ -13753,7 +13752,7 @@
       "name": "CoW | LAS-001/AMB-001",
       "type": 5,
       "buildingId": 1844375,
-      "status": 4
+      "status": 2
     },
     {
       "id": 4926753,
@@ -13900,7 +13899,7 @@
       "name": "WSTM’R | RNLI-001/4×4-001",
       "type": 66,
       "buildingId": 1984410,
-      "status": 1
+      "status": 2
     },
     {
       "id": 5331712,
@@ -14576,15 +14575,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 22779,
-    "credits_user_total": 192193474,
-    "credits_alliance_current": 423756814,
+    "credits_user_current": 44397,
+    "credits_user_total": 192215548,
+    "credits_alliance_current": 423810783,
     "coins_user_current": 381,
-    "credits_alliance_total": 30757962951
+    "credits_alliance_total": 30759130158
   },
   "alliance": {
     "users": 1862,
-    "online": 9,
+    "online": 4,
     "rank": 9,
     "financeActive": true
   }
