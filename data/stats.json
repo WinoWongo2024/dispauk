@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T05:30:11.956112+00:00",
+  "updatedAt": "2026-12-28T15:56:19.989629+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 21,
+    "durationSeconds": 24,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -22,7 +22,7 @@
     "dispatchCentres": 50,
     "allianceBuildings": 1199,
     "equipments": 16,
-    "missionTypes": 1072
+    "missionTypes": 1095
   },
   "stationsByType": {
     "Police Station": 77,
@@ -60,9 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1789,
-    "4": 3,
-    "6": 1
+    "2": 1778,
+    "4": 10,
+    "5": 3,
+    "3": 2
   },
   "vehiclesByType": {
     "5": 700,
@@ -2347,6 +2348,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2567229,
+      "name": "Weston General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 6,
+      "lat": 51.321611143618476,
+      "lon": -2.971186856353536,
+      "personnel": 0,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
+      "dcAssign": "api"
+    },
+    {
       "id": 2701616,
       "name": "East Sussex FCR",
       "type": "Dispatch Centre",
@@ -2407,6 +2423,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2785338,
+      "name": "Manchester Royal Infimary",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 53.46128448937599,
+      "lon": -2.2248630051172658,
+      "personnel": 0,
+      "small": false,
+      "region": "Midlands",
+      "dcId": 2692402,
+      "dcName": "Greater Manchester FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2701813,
       "name": "Long water Ambulance Station ",
       "type": "Ambulance Station",
@@ -2422,21 +2453,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2567229,
-      "name": "Weston General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 6,
-      "lat": 51.321611143618476,
-      "lon": -2.971186856353536,
-      "personnel": 0,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
       "id": 2572689,
       "name": "Shepton Mallet Community",
       "type": "Hospital",
@@ -2449,21 +2465,6 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2785338,
-      "name": "Manchester Royal Infimary",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 53.46128448937599,
-      "lon": -2.2248630051172658,
-      "personnel": 0,
-      "small": false,
-      "region": "Midlands",
-      "dcId": 2692402,
-      "dcName": "Greater Manchester FCR",
       "dcAssign": "api"
     },
     {
@@ -14590,15 +14591,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 103942,
-    "credits_user_total": 192503956,
-    "credits_alliance_current": 424082181,
-    "coins_user_current": 354,
-    "credits_alliance_total": 30765521067
+    "credits_user_current": 149276,
+    "credits_user_total": 192552108,
+    "credits_alliance_current": 424221895,
+    "coins_user_current": 359,
+    "credits_alliance_total": 30767932018
   },
   "alliance": {
     "users": 1861,
-    "online": 4,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
