@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:56:19.989629+00:00",
+  "updatedAt": "2026-12-29T00:33:39.923065+00:00",
   "source": "missionchief.co.uk",
   "sync": {
     "durationSeconds": 24,
@@ -60,10 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1778,
-    "4": 10,
-    "5": 3,
-    "3": 2
+    "2": 1777,
+    "4": 12,
+    "6": 1,
+    "5": 3
   },
   "vehiclesByType": {
     "5": 700,
@@ -2423,21 +2423,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2785338,
-      "name": "Manchester Royal Infimary",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 53.46128448937599,
-      "lon": -2.2248630051172658,
-      "personnel": 0,
-      "small": false,
-      "region": "Midlands",
-      "dcId": 2692402,
-      "dcName": "Greater Manchester FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2701813,
       "name": "Long water Ambulance Station ",
       "type": "Ambulance Station",
@@ -2630,6 +2615,21 @@
       "region": "South East",
       "dcId": 1844373,
       "dcName": "London FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2785338,
+      "name": "Manchester Royal Infimary",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 53.46128448937599,
+      "lon": -2.2248630051172658,
+      "personnel": 0,
+      "small": false,
+      "region": "Midlands",
+      "dcId": 2692402,
+      "dcName": "Greater Manchester FCR",
       "dcAssign": "api"
     },
     {
@@ -14593,13 +14593,13 @@
   "credits": {
     "credits_user_current": 149276,
     "credits_user_total": 192552108,
-    "credits_alliance_current": 424221895,
+    "credits_alliance_current": 424354508,
     "coins_user_current": 359,
-    "credits_alliance_total": 30767932018
+    "credits_alliance_total": 30771177450
   },
   "alliance": {
     "users": 1861,
-    "online": 3,
+    "online": 6,
     "rank": 9,
     "financeActive": true
   }
