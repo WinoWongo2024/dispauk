@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29T16:25:27.070072+00:00",
+  "updatedAt": "2026-12-29T22:37:45.133336+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 24,
+    "durationSeconds": 29,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,11 +60,8 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1766,
-    "1": 6,
-    "4": 16,
-    "5": 4,
-    "7": 1
+    "2": 1792,
+    "6": 1
   },
   "vehiclesByType": {
     "5": 700,
@@ -3894,21 +3891,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2325713,
-      "name": "Scarborough General Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 4,
-      "lat": 54.28179980467448,
-      "lon": -0.4370821595078071,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 1988744,
-      "dcName": "(M2XN) North Yorkshire FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2325710,
       "name": "(S01) Scarborough Police Station",
       "type": "Police Station",
@@ -4042,21 +4024,6 @@
       "dcId": 2311778,
       "dcName": "Hampshire DC",
       "dcAssign": "nearest"
-    },
-    {
-      "id": 2390847,
-      "name": "Royal United Hospital (RUH)",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.39141658271086,
-      "lon": -2.3916416733188,
-      "personnel": 0,
-      "small": false,
-      "region": "South West",
-      "dcId": 2353684,
-      "dcName": "Somerset FCR ",
-      "dcAssign": "api"
     },
     {
       "id": 2366734,
@@ -5214,6 +5181,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2325713,
+      "name": "Scarborough General Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 4,
+      "lat": 54.28179980467448,
+      "lon": -0.4370821595078071,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 1988744,
+      "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2033681,
       "name": "(HRL-001) City of London Fire officer",
       "type": "Home Response / HRL",
@@ -6321,6 +6303,21 @@
       "region": "South East",
       "dcId": 2652880,
       "dcName": "Belgium 🇧🇪 FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2390847,
+      "name": "Royal United Hospital (RUH)",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.39141658271086,
+      "lon": -2.3916416733188,
+      "personnel": 0,
+      "small": false,
+      "region": "South West",
+      "dcId": 2353684,
+      "dcName": "Somerset FCR ",
       "dcAssign": "api"
     },
     {
@@ -14592,15 +14589,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 787978,
-    "credits_user_total": 193261263,
-    "credits_alliance_current": 424674929,
+    "credits_user_current": 803877,
+    "credits_user_total": 193278931,
+    "credits_alliance_current": 424754213,
     "coins_user_current": 351,
-    "credits_alliance_total": 30776849867
+    "credits_alliance_total": 30779113969
   },
   "alliance": {
     "users": 1863,
-    "online": 7,
+    "online": 4,
     "rank": 9,
     "financeActive": true
   }
