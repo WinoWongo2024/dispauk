@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T07:48:56.698332+00:00",
+  "updatedAt": "2026-12-31T16:07:40.454322+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 23,
+    "durationSeconds": 27,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -14588,15 +14588,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 811271,
-    "credits_user_total": 193287147,
-    "credits_alliance_current": 425000664,
+    "credits_user_current": 812599,
+    "credits_user_total": 193288475,
+    "credits_alliance_current": 425053091,
     "coins_user_current": 351,
-    "credits_alliance_total": 30786385470
+    "credits_alliance_total": 30787637136
   },
   "alliance": {
-    "users": 1863,
-    "online": 2,
+    "users": 1862,
+    "online": 6,
     "rank": 9,
     "financeActive": true
   }
