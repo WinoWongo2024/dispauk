@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T16:07:40.454322+00:00",
+  "updatedAt": "2026-12-31T22:31:47.642898+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 27,
+    "durationSeconds": 23,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,7 +60,10 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1793
+    "2": 1756,
+    "4": 34,
+    "6": 1,
+    "5": 2
   },
   "vehiclesByType": {
     "5": 700,
@@ -2015,6 +2018,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2785338,
+      "name": "Manchester Royal Infimary",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 53.46128448937599,
+      "lon": -2.2248630051172658,
+      "personnel": 0,
+      "small": false,
+      "region": "Midlands",
+      "dcId": 2692402,
+      "dcName": "Greater Manchester FCR",
+      "dcAssign": "api"
+    },
+    {
       "id": 2572615,
       "name": "Bristol Airport Fire Station",
       "type": "Fire Station",
@@ -2057,21 +2075,6 @@
       "region": "Midlands",
       "dcId": 2701662,
       "dcName": "Norfolk FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2785338,
-      "name": "Manchester Royal Infimary",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 53.46128448937599,
-      "lon": -2.2248630051172658,
-      "personnel": 0,
-      "small": false,
-      "region": "Midlands",
-      "dcId": 2692402,
-      "dcName": "Greater Manchester FCR",
       "dcAssign": "api"
     },
     {
@@ -3062,21 +3065,6 @@
       "region": "Midlands",
       "dcId": 2621062,
       "dcName": "Staffordshire DC",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2620355,
-      "name": "Leeds General Infirmary ",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 10,
-      "lat": 53.8023946581611,
-      "lon": -1.554507023226996,
-      "personnel": 0,
-      "small": false,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -6230,21 +6218,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 2777210,
-      "name": "Seacroft AS",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.8259134,
-      "lon": -1.4594552,
-      "personnel": 3,
-      "small": false,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
-      "dcAssign": "api"
-    },
-    {
       "id": 2658825,
       "name": "Filton HRL SAR 4×4 #001",
       "type": "Home Response / HRL",
@@ -6257,21 +6230,6 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777211,
-      "name": "Seacroft AS/FW",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.806305,
-      "lon": -1.4728002,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -6317,21 +6275,6 @@
       "region": "Wales",
       "dcId": 2469519,
       "dcName": "𝙒𝙖𝙡𝙚𝙨 🏴󠁧󠁢󠁷󠁬󠁳󠁿 𝘾𝙮𝙢𝙧𝙪",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777212,
-      "name": "St James FW",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.8063582,
-      "lon": -1.5224325,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -6767,66 +6710,6 @@
       "region": "South West",
       "dcId": 2638184,
       "dcName": "Cornwall FCR",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777219,
-      "name": "Menston Ambulance Station",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.8862957,
-      "lon": -1.7288785,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777222,
-      "name": "Todmorden Ambulance",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.7159541,
-      "lon": -2.0959433,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777223,
-      "name": "Yorkshire Air Ambulance Nostell Air Base",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.6554218,
-      "lon": -1.3974766,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
-      "dcAssign": "api"
-    },
-    {
-      "id": 2777224,
-      "name": "Huddersfield Ambulance Station",
-      "type": "Ambulance Station",
-      "typeId": 2,
-      "level": 0,
-      "lat": 53.6518807,
-      "lon": -1.8014846,
-      "personnel": 3,
-      "small": true,
-      "region": "North",
-      "dcId": 2620223,
-      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -11255,6 +11138,21 @@
       "dcAssign": "api"
     },
     {
+      "id": 2777212,
+      "name": "St James FW",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.8063582,
+      "lon": -1.5224325,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
       "id": 2692435,
       "name": "Buxton Ambulance Station",
       "type": "Ambulance Station",
@@ -11357,6 +11255,21 @@
       "region": "South West",
       "dcId": 2353684,
       "dcName": "Somerset FCR ",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2620355,
+      "name": "Leeds General Infirmary ",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 10,
+      "lat": 53.8023946581611,
+      "lon": -1.554507023226996,
+      "personnel": 0,
+      "small": false,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -11510,6 +11423,36 @@
       "dcAssign": "api"
     },
     {
+      "id": 2777210,
+      "name": "Seacroft AS",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.8259134,
+      "lon": -1.4594552,
+      "personnel": 3,
+      "small": false,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2777222,
+      "name": "Todmorden Ambulance",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.7159541,
+      "lon": -2.0959433,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
       "id": 2715874,
       "name": "Herne Bay Ambulance Station ",
       "type": "Ambulance Station",
@@ -11522,6 +11465,66 @@
       "region": "South East",
       "dcId": 2701608,
       "dcName": "Kent FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2777224,
+      "name": "Huddersfield Ambulance Station",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.6518807,
+      "lon": -1.8014846,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2777219,
+      "name": "Menston Ambulance Station",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.8862957,
+      "lon": -1.7288785,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2777211,
+      "name": "Seacroft AS/FW",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.806305,
+      "lon": -1.4728002,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
+      "dcAssign": "api"
+    },
+    {
+      "id": 2777223,
+      "name": "Yorkshire Air Ambulance Nostell Air Base",
+      "type": "Ambulance Station",
+      "typeId": 2,
+      "level": 0,
+      "lat": 53.6554218,
+      "lon": -1.3974766,
+      "personnel": 3,
+      "small": true,
+      "region": "North",
+      "dcId": 2620223,
+      "dcName": "⁠[WY-ECC] West Yorks Emergency Control⁠",
       "dcAssign": "api"
     },
     {
@@ -14227,7 +14230,7 @@
       "name": "HPS | M2XN/DSU-001",
       "type": 12,
       "buildingId": 2311530,
-      "status": 2
+      "status": 4
     },
     {
       "id": 6269495,
@@ -14588,15 +14591,15 @@
     }
   ],
   "credits": {
-    "credits_user_current": 812599,
-    "credits_user_total": 193288475,
-    "credits_alliance_current": 425053091,
+    "credits_user_current": 817178,
+    "credits_user_total": 193293563,
+    "credits_alliance_current": 425118950,
     "coins_user_current": 351,
-    "credits_alliance_total": 30787637136
+    "credits_alliance_total": 30788974181
   },
   "alliance": {
     "users": 1862,
-    "online": 6,
+    "online": 3,
     "rank": 9,
     "financeActive": true
   }
