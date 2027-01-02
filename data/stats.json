@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01T20:43:48.348382+00:00",
+  "updatedAt": "2027-01-02T01:51:51.604226+00:00",
   "source": "missionchief.co.uk",
   "sync": {
-    "durationSeconds": 31,
+    "durationSeconds": 23,
     "schedule": "hourly"
   },
   "endpoints": {
@@ -60,8 +60,7 @@
     "Scotland": 4
   },
   "vehicleStatus": {
-    "2": 1730,
-    "1": 47,
+    "2": 1777,
     "6": 1,
     "4": 10,
     "5": 5
@@ -2574,21 +2573,6 @@
       "dcAssign": "api"
     },
     {
-      "id": 1984392,
-      "name": "Alliance Hospital - St Mary’s Hospital",
-      "type": "Hospital",
-      "typeId": 4,
-      "level": 30,
-      "lat": 51.51711454186931,
-      "lon": -0.17422326377227623,
-      "personnel": 0,
-      "small": false,
-      "region": "South East",
-      "dcId": 1844373,
-      "dcName": "London FCR",
-      "dcAssign": "api"
-    },
-    {
       "id": 2650386,
       "name": "Wexford Ambulance Station",
       "type": "Ambulance Station",
@@ -2721,6 +2705,21 @@
       "region": "North",
       "dcId": 1988744,
       "dcName": "(M2XN) North Yorkshire FCR",
+      "dcAssign": "api"
+    },
+    {
+      "id": 1984392,
+      "name": "Alliance Hospital - St Mary’s Hospital",
+      "type": "Hospital",
+      "typeId": 4,
+      "level": 30,
+      "lat": 51.51711454186931,
+      "lon": -0.17422326377227623,
+      "personnel": 0,
+      "small": false,
+      "region": "South East",
+      "dcId": 1844373,
+      "dcName": "London FCR",
       "dcAssign": "api"
     },
     {
@@ -14042,14 +14041,14 @@
       "name": "HFS | NYF-001/WL-001",
       "type": 0,
       "buildingId": 1988057,
-      "status": 1
+      "status": 2
     },
     {
       "id": 5341847,
       "name": "HFS | NYF-001/WL-002",
       "type": 0,
       "buildingId": 1988057,
-      "status": 1
+      "status": 2
     },
     {
       "id": 5342846,
@@ -14063,7 +14062,7 @@
       "name": "HGFS | HRLNY-001/FO-001",
       "type": 3,
       "buildingId": 1988490,
-      "status": 1
+      "status": 2
     },
     {
       "id": 5343001,
@@ -14224,7 +14223,7 @@
       "name": "HPS | M2XN/IRV-001",
       "type": 8,
       "buildingId": 2311530,
-      "status": 1
+      "status": 2
     },
     {
       "id": 6269475,
@@ -14245,7 +14244,7 @@
       "name": "KBR | NYF-002/WL-001",
       "type": 0,
       "buildingId": 2311542,
-      "status": 1
+      "status": 2
     },
     {
       "id": 6269521,
@@ -14378,7 +14377,7 @@
       "name": "RPN | NYF-003/RP-001",
       "type": 16,
       "buildingId": 2312467,
-      "status": 1
+      "status": 2
     },
     {
       "id": 6283750,
@@ -14594,13 +14593,13 @@
   "credits": {
     "credits_user_current": 1504401,
     "credits_user_total": 194056915,
-    "credits_alliance_current": 425286093,
+    "credits_alliance_current": 425349462,
     "coins_user_current": 355,
-    "credits_alliance_total": 30793527075
+    "credits_alliance_total": 30794825143
   },
   "alliance": {
     "users": 1862,
-    "online": 6,
+    "online": 5,
     "rank": 9,
     "financeActive": true
   }
